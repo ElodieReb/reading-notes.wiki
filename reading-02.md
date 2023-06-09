@@ -4,7 +4,7 @@ Title =
 
 Objective = 
 
-Reading Comprehension
+### Reading Comprehension
 
 1. Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need? 
 2. What details are you looking for when finding a motherboard which fits your processor? 
