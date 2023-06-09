@@ -11,5 +11,5 @@ Reading Comprehension
 3. What are the tradeoffs you’d evaluate while selecting a storage device? 
 4. Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
 
-## Things I'd like to know more about
+### Things I'd like to know more about
 
