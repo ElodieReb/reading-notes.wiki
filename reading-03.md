@@ -2,7 +2,7 @@
 
 Title = What is BIOS
 
-Objective = 
+Objective = This reading is relevant to what we are studying in class as we want to know the various points where problems might occur in a computer system's operation. Error in the BIOS or CMOS would be one of the first places something could go wrong when booting up a new computer system.
 
 ### Reading Comprehension
 1. <i> What is the BIOS? </i> BIOS stands for Basic Input Output System. It is a system utility program that loads the operating system into the main system memory (RAM) when a computer is switched on. It also performs some initial diagnostic tests (POST) and initializes the hardware during the booting process. 
