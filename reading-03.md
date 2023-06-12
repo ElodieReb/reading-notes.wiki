@@ -1,6 +1,6 @@
 ## Reading Notes for Class 03, Self-Paces Ops 102
 
-Title = What is BIOS
+Title = What is BIOS ?
 
 Objective = This reading is relevant to what we are studying in class as we want to know the various points where problems might occur in a computer system's operation. Error in the BIOS or CMOS would be one of the first places something could go wrong when booting up a new computer system.
 
