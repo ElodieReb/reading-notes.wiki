@@ -2,7 +2,7 @@
 
 Title = The Complete Beginner's Guide to Ubuntu
 
-Objective = 
+Objective = The information disclosed in this article is important as it is introducing us to the Ubuntu OS which we will be interacting with in our upcoming labs. Understanding Ubuntu will help to distinguish the advantages/disadvantages of this OS compared to others we will be using further down the road.
 
 ### Reading Comprehension
 
@@ -11,7 +11,5 @@ Objective =
 3. <i> What is the Ubuntu GNOME Shell? </i> GNOME is the default desktop environment in Ubuntu that has a powerful search tool for finding all necessary applications and documents. That said, the GNOME shell is the graphical display belonging to the GNOME desktop environment. 
 4. <i> How do I install software from the command line? </i> Software can be installed in Ubuntu from the command line by running the following command `apt install package_name`. (Additional source: [https://medium.com/geekculture/5-different-ways-to-install-software-on-ubuntu-linux-14ae6b95d1d2](https://medium.com/geekculture/5-different-ways-to-install-software-on-ubuntu-linux-14ae6b95d1d2))
 
-### Other Notes
-
-### Thing's I'd Like to Know More About
-* 
+### Things I'd Like to Know More About
+* There were some additional methods of installation listed in the additional source I linked above. I'd like to understand when I should be using those methods if we will be using Ubuntu in the future.
