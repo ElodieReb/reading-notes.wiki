@@ -1,8 +1,8 @@
 ## Reading Notes for Class 05, Self-Paced Ops 102
 
-Title = 
+Title = Linux command line for beginner
 
-Objective = 
+Objective = The information covered in this reading is important for us to know as we start to experiment with the Unubu command line as this "shell" is the central place where all commands can be made to navigate the system. For this reason, understanding how to type commands and how the shell executes the commands is essential.
 
 ### Reading Comprehension
 1. <i> Explain the terms “shell”, “terminal”, “cli”, and “command prompt”. Why are these still used today, when we have graphical interfaces? </i> These are all terms that refer to the Linux command line which is a text interface to your computer. 
