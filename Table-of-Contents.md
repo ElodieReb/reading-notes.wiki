@@ -5,3 +5,5 @@ reading-02: https://github.com/ElodieReb/ops102-reading-notes/wiki/reading-02
 reading-03: https://github.com/ElodieReb/ops102-reading-notes/wiki/reading-03
 
 reading-04: https://github.com/ElodieReb/ops102-reading-notes/wiki/reading-04
+
+reading-05: https://github.com/ElodieReb/ops102-reading-notes/wiki/reading-05
