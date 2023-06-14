@@ -2,7 +2,7 @@
 
 Title = What one home router can do - The WRT54GL
 
-Objective = 
+Objective = This reading tells us about the importance of having open-source firmware available as it can make even old hardware attractive. I assume this reading is to introduce the topic of open-source firmware in establishing a network. 
 
 ### Reading Comprehension
 1. <i> What makes the Linksys WRT54GL famous? </i> It is famous because it came out in 2005 and it continues to be sold in large enough numbers to earn millions of dollars per year. 
