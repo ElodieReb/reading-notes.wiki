@@ -13,3 +13,5 @@ reading-06: https://github.com/ElodieReb/ops102-reading-notes/wiki/reading-06
 reading-07: https://github.com/ElodieReb/ops102-reading-notes/wiki/reading-07
 
 reading-08: https://github.com/ElodieReb/ops102-reading-notes/wiki/reading-08
+
+reading-09: https://github.com/ElodieReb/ops102-reading-notes/wiki/reading-09
