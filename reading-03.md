@@ -1,4 +1,4 @@
-## Reading Notes for Class 03, Self-Paces Ops 102
+## Reading Notes for Class 03, Self-Paced Ops 102
 
 Title = What is BIOS ?
 
