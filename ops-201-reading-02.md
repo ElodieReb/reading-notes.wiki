@@ -1,7 +1,7 @@
 ## Reading Notes for Class 02, Self-Paced Ops 201
 
 ### Objective
-Today's readings give us a broad understanding of the two platforms, GitHub and VS Code, which we will be interacting with throughout our ops courses.
+Today's readings give us a broad understanding of the two platforms, GitHub and VS Code, which we will be interacting with throughout our ops courses. (Taken from the description for Ops 201 Lab 02) Git lets us manage our GitHub repositories via command line, and VS Code is an industry-standard IDE for coding purposes.
 
 ### Reading Comprehension 01
 
