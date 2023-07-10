@@ -1,4 +1,4 @@
-# Reading Notes for Class 03, Self-Paced Ops 201
+## Reading Notes for Class 03, Self-Paced Ops 201
 
 ### Objective
 Today's reading is relevant to what we are studying in this module as it provides an overview of the help desk role and highlights how a combination of hard and soft skills is required in order to be successful in the position. 
