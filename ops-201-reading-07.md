@@ -1,6 +1,7 @@
 ## Reading Notes for Class 07, Self-Paced Ops 201
 
 ### Objective
+Today's readings are relevant to what we are studying in class as it introduces us to PowerShell, a programming language that systems administrators and hackers are using today.
 
 ### Reading Comprehension (1)
 
