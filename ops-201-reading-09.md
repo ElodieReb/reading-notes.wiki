@@ -1,6 +1,7 @@
 ## Reading Notes for Class 09, Self-Paced Ops 201
 
 ### Objective
+This reading is relevant to what we are learning in lecture as SOPs are the bread and butter to consistency in an organization, especially in the execution of tasks in an IT department. To streamline work processes and maintain the goals/mission of a company, it is important that clear instructions exist to determine how repetitive tasks and procedures should be completed. 
 
 ### Reading Comprehension
 
