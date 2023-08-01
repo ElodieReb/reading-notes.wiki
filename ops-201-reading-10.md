@@ -1,6 +1,7 @@
 ## Reading Notes for Class 10, Self-Paced Ops 201
 
 ### Objective
+The content of today's reading relates to what we are studying in class as I assume we will be learning more about how to backup, package and employ VMs across different systems. Backups help us in the event of error/data loss, therefore, it is important that we have tools like Veeam to aid us in securing valuable data.
 
 ### Reading Comprehension
 
