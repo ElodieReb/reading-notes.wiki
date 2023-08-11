@@ -1,6 +1,7 @@
 ## Reading Notes for Class 11, Self-Paced Ops 201
 
 ### Objective
+Today's readings relate to what we are studying in class as it highlights things we should be looking for in the event that an SSD fails. As future IT professionals, it is important that we be able to recognize the signs of an issue taking place so that we are able to better diagnose the problem and come up with an effective solution for the user. In the case of the corrupt SSD, there are a few different ways that functionality can possibly be restored, or that the user's data can be recovered. In extreme cases, the DBAN program can be employed to completely wipe a hard drive. This should be a last resort option, however. 
 
 ### Reading Comprehension (1)
 
