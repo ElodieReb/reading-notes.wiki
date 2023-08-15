@@ -12,3 +12,6 @@ Title = Introduction to pfSense: An Open-Source Firewall and Router Platform
 3. <i> Where can you find support options for pfSense users? </i> Free support is available through forums, mailing lists, and also on IRC. The company that founded pfSense also offers commercial support (designed for users running pfSense in an enterprise environment). 
 4. <i> How can you access the automatic configuration backup utility in pfSense? </i> Commercial support subscribers can access the automatic configuration backup utility. 
 5. <i> Reflect on the importance of cultural awareness in the field of network security and administration. How might cultural differences influence decision-making and problem-solving when dealing with virtual routers and firewalls, like pfSense, in a global context? </i> The biggest cultural difference I can think of that would influence decision-making in regard to network security and administration is the security/privacy expectation which has the potential to vary across different cultures. That being said, it is important to be aware of these differences in the event that a member of a culture different from one's own requests aid in setting up a virtual router or firewall as the customer's needs may be different than what is expected. 
+
+### Things I'd like to know more about
+* nada
