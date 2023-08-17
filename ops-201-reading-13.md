@@ -1,7 +1,7 @@
 ## Reading Notes for Class 13, Self-Paced Ops 201
 
 ### Objective
-
+Today's reading is relevant to what we are studying in lecture as it introduces the concept of cloud virtualization, specifically using AWS. 
 
 ### Reading Comprehension (1)
 
